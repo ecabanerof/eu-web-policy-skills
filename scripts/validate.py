@@ -27,7 +27,7 @@ def check_skills(errors):
             errors.append(f"{skill.name}: missing SKILL.md")
             continue
         text = entry.read_text(encoding="utf-8")
-        match = re.match(r"---\n(.*?)\n---\n", text, re.DOTALL)
+        match = re.match(r"---\r?\n(.*?)\r?\n---\r?\n", text, re.DOTALL)
         if not match:
             errors.append(f"{skill.name}: missing frontmatter")
             continue
