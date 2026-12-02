@@ -22,11 +22,7 @@ A fictional UK shop sells stationery online.
 Its checkout shows the price and delivery charge, and its analytics starts after the visitor allows it.
 Here is how a review changes three excerpts using those facts.
 
-| Page | Before | After |
-| --- | --- | --- |
-| Terms and conditions | “All sales are final.” | “You can tell us that you want to cancel within 14 days after you receive your order.” |
-| Privacy policy | “We may use your details to improve our services, send offers, or share information with trusted partners as needed.” | “We use your order details to take and fulfil your purchase and your contact form details to answer your enquiry.” |
-| Cookie policy | “By continuing to browse this website, you agree to our cookies.” | “Optional analytics starts after you choose to allow it.” |
+![Before and after excerpts for a fictional UK shop showing how the review corrects returns, describes why the shop uses customer data, and explains when optional analytics starts](assets/policy-review-before-after.svg)
 
 The review replaces the blanket returns clause, removes unsupported marketing claims, and describes the actual cookie choice.
 The return address, retention periods, and analytics inventory remain in the handover for the operator to verify. [Example facts and review notes](examples/online-shop/README.md) · [Before excerpts](examples/online-shop/before.md) · [After excerpts and handover](examples/online-shop/after.md)
