@@ -60,6 +60,9 @@ Keep credentials, customer records and nonpublic business facts out of external 
 ## Draft or review the requested documents
 
 For drafting, assemble only the selected sections of the [policy pack template](assets/policy-pack-template.md).
+When reviewing existing wording, show short before-and-after excerpts for the material changes where they help the operator review the proposal.
+Explain which clauses should be removed or replaced and why, with the supporting site fact or official source.
+Record unresolved claims in the handover and draft only the wording supported by the evidence.
 
 - **Terms and conditions.** Separate website use from binding offers and transactions.
   Identify who contracts and distinguish informational sites, business sales, consumer sales, subscriptions and marketplaces.

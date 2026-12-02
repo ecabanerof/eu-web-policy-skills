@@ -6,7 +6,35 @@ Each skill combines an editable template with prompts for verifying business fac
 
 ![A laptop, a world globe, and a stack of tabbed policy documents on a desk](assets/website-policy-drafting-banner.jpg)
 
-Start with the [installation guide](#install-and-use), [choose your markets](#choose-your-scope), or try an [example prompt](#example-prompts).
+Install the four skills with the skills.sh CLI.
+
+```sh
+npx skills add ecabanerof/eu-web-policy-skills --skill '*'
+```
+
+[Before and after](#before-and-after) · [Install one skill](#install-and-use) · [Choose your markets](#choose-your-scope) · [Example prompts](#example-prompts)
+
+## Before and after
+
+A fictional UK shop sells stationery online.
+Its checkout shows the price and delivery charge, and its analytics starts after the visitor allows it.
+Here is how a review changes three excerpts using those facts.
+
+| Page | Before | After |
+| --- | --- | --- |
+| Terms and conditions | “All sales are final.” | “You can tell us that you want to cancel within 14 days after you receive your order.” |
+| Privacy policy | “We may use your details to improve our services, send offers, or share information with trusted partners as needed.” | “We use your order details to take and fulfil your purchase and your contact form details to answer your enquiry.” |
+| Cookie policy | “By continuing to browse this website, you agree to our cookies.” | “Optional analytics starts after you choose to allow it.” |
+
+The review replaces the blanket returns clause, removes unsupported marketing claims, and describes the actual cookie choice.
+The return address, retention periods, and analytics inventory remain in the handover for the operator to verify. [Example facts and review notes](examples/online-shop/README.md) · [Before excerpts](examples/online-shop/before.md) · [After excerpts and handover](examples/online-shop/after.md)
+
+## How the review works
+
+1. **Set the scope.** Identify the policies, markets, operator, and actual website features.
+2. **Check the claims.** Compare the existing text with site evidence and current official sources for the selected markets.
+3. **Propose changes.** Remove irrelevant boilerplate, replace unsupported claims with verified wording, and keep disclosures that apply to the site.
+4. **Identify what needs verification.** List missing facts and implementation checks, including where a checkout, collection notice, or consent control must match the text.
 
 ## Choose an agent skill
 
@@ -42,6 +70,17 @@ If you ask for a worldwide review, give the countries you serve or launch first 
 The handover identifies what it verified and which markets or decisions still need evidence.
 
 ## Install and use
+
+To install only the global skill, use the `--skill` option.
+You can substitute any skill name from the table above.
+
+```sh
+npx skills add ecabanerof/eu-web-policy-skills --skill global-web-policies
+```
+
+In Codex, invoke `$global-web-policies` and describe the website, markets, and policies you want.
+
+### Install manually from GitHub
 
 Download or clone the repository.
 
