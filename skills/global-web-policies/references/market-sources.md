@@ -17,8 +17,8 @@ Use an official translation where available and verify the authoritative text wh
 
 ## Europe
 
-- Use the [European jurisdiction guide](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/JURISDICTIONS.md) to distinguish EU Member States, the EEA, the United Kingdom, Switzerland and other European markets.
-  For the EU, the EEA, the United Kingdom and Switzerland, use the applicable [terms](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/skills/eu-website-terms/references/legal-basis.md), [privacy](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/skills/eu-privacy-notice/references/legal-basis.md) and [cookie](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/skills/eu-cookie-policy/references/legal-basis.md) references.
+- Use the [European jurisdiction guide](jurisdictions.md) to distinguish EU Member States, the EEA, the United Kingdom, Switzerland and other European markets.
+  For the EU, the EEA, the United Kingdom and Switzerland, use the applicable [terms](eu-terms-legal-basis.md), [privacy](eu-privacy-legal-basis.md) and [cookie](eu-cookies-legal-basis.md) references.
   Check consumer and privacy rules independently when the site serves customers or monitors users outside the operator's establishment.
   For EU GDPR scope and transfers, use the [EDPB territorial scope guidance](https://www.edpb.europa.eu/documents/guideline/guidelines-32018-on-the-territorial-scope-of-the-gdpr-article-3-version-adopted_en) and the [European Commission's adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en).
   Verify language and implementation requirements in each target market.

@@ -321,8 +321,10 @@ The [privacy policy template](skills/eu-privacy-notice/assets/privacy-template.m
 When changing a legal rule, link to the official consolidated text, decision, or current regulator guidance and record its applicability date.
 Check national transposition and, where relevant, EEA incorporation and territorial extent.
 Keep examples fictional and keep private project evidence outside this repository.
-Edit `skills/global-web-policies/references/policy-tells.md` and copy it unchanged to the other three skill folders, so that each installed skill carries the same catalogue.
-Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical catalogue copies, and relative links.
+Each skill must work when installed on its own, so it carries every file it reads and never fetches this repository at runtime.
+Some files are therefore copies: `policy-tells.md` from the global skill, `jurisdictions.md` from [JURISDICTIONS.md](JURISDICTIONS.md), and the global skill's `eu-*-legal-basis.md` from each European skill's `legal-basis.md`.
+Edit the source file and copy it unchanged to each copy listed in [`scripts/validate.py`](scripts/validate.py).
+Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical copies, links to the repository from inside a skill, and relative links.
 
 Open an issue or pull request for a source correction, a new market reference, or an example that reveals a gap in a template.
 Include the jurisdiction, the official source, and a short explanation of what changes for the reader.

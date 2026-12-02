@@ -49,7 +49,7 @@ Recheck the applicable law and current regulator guidance before delivering a ne
 - **Switzerland.** Check the [Federal Act on Data Protection](https://www.fedlex.admin.ch/eli/cc/2022/491/en) and [FDPIC guidance on the duty to provide information](https://www.edoeb.admin.ch/en/duty-to-provide-information).
   Verify Swiss transparency, rights, complaints and cross-border disclosure requirements before borrowing GDPR wording.
 - **Other European jurisdictions and territories.** Verify the relevant data protection statute, sector law and competent authority.
-  The [jurisdiction guide](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/JURISDICTIONS.md) lists national legislative gateways.
+  The [jurisdiction guide](jurisdictions.md) lists national legislative gateways.
   The [Council of Europe treaty directory](https://www.coe.int/en/web/data-protection/convention108/parties) helps identify treaty status.
   Use the national law for the actual notice duties and consider EU GDPR territorial scope separately.
 

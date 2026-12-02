@@ -47,6 +47,6 @@ Distinguish regulations, transposed directives, court decisions, and regulator g
 - **Switzerland.** Start with the [Federal SME Portal's e-commerce guidance](https://www.kmu.admin.ch/en/statutory-obligations-swiss-and-european-e-commerce-laws), then verify the applicable federal law on seller disclosure, electronic contracting, guarantees and return or withdrawal terms.
   Check the actual offer and the destination market before drafting a return or withdrawal clause.
 - **Other European jurisdictions and territories.** Use the national gazette or official legislation portal and the local consumer authority.
-  The [jurisdiction guide](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/JURISDICTIONS.md) lists national legislative gateways.
+  The [jurisdiction guide](jurisdictions.md) lists national legislative gateways.
   The [UNCTAD consumer protection map](https://unctad.org/topic/competition-and-consumer-protection/consumer-protection-map) can help locate institutions.
   Verify trader disclosure, distance-contract rights, dispute routes and any mandatory language under the applicable local law.

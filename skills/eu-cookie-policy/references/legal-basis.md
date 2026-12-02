@@ -35,7 +35,7 @@ Verify the current national rule and guidance for each applicable market at the 
 - **Switzerland.** Check Article 45c of the Telecommunications Act, the [Federal Act on Data Protection](https://www.fedlex.admin.ch/eli/cc/2022/491/en), and the [FDPIC's cookie guidance](https://www.edoeb.admin.ch/en/guidelines-on-data-processing-using-cookies).
   Determine when information, refusal or consent is required under the applicable Swiss rules and circumstances.
 - **Other European jurisdictions and territories.** Verify the local terminal-access, communications and data protection rules and the competent authorities.
-  The [jurisdiction guide](https://github.com/ecabanerof/eu-web-policy-skills/blob/main/JURISDICTIONS.md) lists national legislative gateways.
+  The [jurisdiction guide](jurisdictions.md) lists national legislative gateways.
   Classify each operation using the local requirements.
 
 Record differences in exemptions, first-layer choices, refusal, withdrawal and renewal before using one implementation across markets.

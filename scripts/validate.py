@@ -10,7 +10,28 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
-SHARED_FILES = ["references/policy-tells.md"]
+# Each skill must work when installed alone, so shared material is copied into
+# every skill folder. Each source file below must match all of its copies.
+GLOBAL_REFS = "skills/global-web-policies/references"
+COPIES = {
+    "skills/global-web-policies/references/policy-tells.md": [
+        f"skills/{name}/references/policy-tells.md"
+        for name in ("eu-website-terms", "eu-privacy-notice", "eu-cookie-policy")
+    ],
+    "JURISDICTIONS.md": [
+        f"skills/{name}/references/jurisdictions.md"
+        for name in (
+            "eu-website-terms",
+            "eu-privacy-notice",
+            "eu-cookie-policy",
+            "global-web-policies",
+        )
+    ],
+    "skills/eu-website-terms/references/legal-basis.md": [f"{GLOBAL_REFS}/eu-terms-legal-basis.md"],
+    "skills/eu-privacy-notice/references/legal-basis.md": [f"{GLOBAL_REFS}/eu-privacy-legal-basis.md"],
+    "skills/eu-cookie-policy/references/legal-basis.md": [f"{GLOBAL_REFS}/eu-cookies-legal-basis.md"],
+}
+REPO_URL = "github.com/ecabanerof/eu-web-policy-skills"
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 HEADING = re.compile(r"^#+\s+(.*)$", re.MULTILINE)
 
@@ -40,14 +61,26 @@ def check_skills(errors):
             errors.append(f"{skill.name}: empty description")
 
 
+def normalized(path):
+    return path.read_bytes().replace(b"\r\n", b"\n")
+
+
 def check_shared(errors):
-    for relative in SHARED_FILES:
-        copies = {p.parent.parent.name: p.read_bytes() for p in SKILLS.glob(f"*/{relative}")}
-        skills = {p.name for p in SKILLS.iterdir() if p.is_dir()}
-        for missing in sorted(skills - copies.keys()):
-            errors.append(f"{missing}: missing {relative}")
-        if len(set(copies.values())) > 1:
-            errors.append(f"{relative} differs between skill folders")
+    for source, copies in COPIES.items():
+        original = normalized(ROOT / source)
+        for copy in copies:
+            path = ROOT / copy
+            if not path.is_file():
+                errors.append(f"{copy}: missing copy of {source}")
+            elif normalized(path) != original:
+                errors.append(f"{copy}: differs from {source}")
+
+
+def check_self_contained(errors):
+    # Skills must not tell the agent to fetch this repository at runtime.
+    for path in sorted(SKILLS.rglob("*.md")):
+        if REPO_URL in path.read_text(encoding="utf-8"):
+            errors.append(f"{path.relative_to(ROOT)}: links to the repository instead of a bundled file")
 
 
 def check_links(errors):
@@ -72,6 +105,7 @@ def main():
     errors = []
     check_skills(errors)
     check_shared(errors)
+    check_self_contained(errors)
     check_links(errors)
     for error in errors:
         print(error)
