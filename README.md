@@ -6,7 +6,7 @@
 
 <p align="center">Open-source agent skills that make website terms, privacy policies, and cookie policies meet the law that applies to the site.</p>
 
-<p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills">View on Skills.sh</a></p>
+<p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills"><img src="https://skills.sh/b/ecabanerof/eu-web-policy-skills" alt="Skills.sh"></a></p>
 
 Most legal pages are copied from a template and never checked against the site or the law.
 "All sales are final" on a shop whose customers have a statutory right to cancel.
