@@ -1,12 +1,18 @@
 # Website Terms, Privacy Policy, and Cookie Policy Skills
 
 <p align="center">
-  <img src="assets/website-policy-drafting-banner.jpg" width="100%" alt="A laptop, a world globe, and a stack of tabbed policy documents on a desk">
+  <img src="assets/banner.svg" width="100%" alt="A cookie notice before and after review: consent by continued browsing becomes an analytics choice with a Cookie settings button">
 </p>
 
-<p align="center">Open-source agent skills for website terms and conditions, privacy policies, and cookie policies.</p>
+<p align="center">Open-source agent skills that make website terms, privacy policies, and cookie policies meet the law that applies to the site.</p>
 
 <p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills">View on Skills.sh</a></p>
+
+Most legal pages are copied from a template and never checked against the site or the law.
+"All sales are final" on a shop whose customers have a statutory right to cancel.
+"By continuing to browse, you accept our cookies" when consent must be an affirmative choice.
+"We keep information for as long as necessary" when the law asks for a period or concrete criteria.
+These skills find that wording, replace it with text that contains every element the applicable rule requires, and hand back the facts only the operator can confirm.
 
 Choose the documents you need, describe what your website does, and name the markets you want to cover.
 Each skill combines an editable template with prompts for verifying business facts, checking official legal sources, and identifying implementation work.
@@ -31,23 +37,70 @@ Open the [global-web-policies skill](https://raw.githubusercontent.com/ecabanero
 For a focused European review, use the relevant skill in the table below.
 Resolve references and templates relative to the selected `SKILL.md` and ask the user for any facts needed to complete the review.
 
-## Before and after
+## What it finds and fixes
 
 A fictional UK shop sells stationery online.
 Its checkout shows the price and delivery charge, and its analytics starts after the visitor allows it.
-Here is how a review changes three excerpts using those facts.
+Here is how a review treats its terms, privacy and cookie excerpts, with each problem tagged by the rule it breaks.
 
 <p align="center">
-  <img src="assets/policy-review-before-after.svg" width="100%" alt="Before and after excerpts from a UK shop covering returns, how the shop uses customer data, and when optional analytics starts">
+  <img src="assets/policy-tells-anatomy.svg" width="100%" alt="A shop's legal pages with eleven policy tells tagged by rule id, next to the same excerpts after review">
 </p>
 
-The review replaces the blanket returns clause, removes unsupported marketing claims, and describes the actual cookie choice.
-The return address, retention periods, and analytics inventory remain in the handover for the operator to verify. [Example facts and review notes](examples/online-shop/README.md) · [Before excerpts](examples/online-shop/before.md) · [After excerpts and handover](examples/online-shop/after.md)
+Each tell is wording that usually signals a legal defect or a gap between the policy and the site.
+The [policy tells catalogue](skills/global-web-policies/references/policy-tells.md) gives, for each one, the rule it conflicts with, the official source, what compliant text must contain, and when the item stays on hold.
+
+| Id | Tell | Example | Rule it conflicts with |
+| --- | --- | --- | --- |
+| P1 | Statutory rights waived away | "All sales are final" | Consumer Rights Directive Articles 9 and 25, Sale of Goods Directive; UK Consumer Contracts Regulations 2013 and Consumer Rights Act 2015 |
+| P2 | Consent by browsing or by default | "By continuing to browse, you accept our cookies" | ePrivacy Article 5(3), GDPR Articles 4(11) and 7, CJEU Planet49; UK PECR as amended in 2026 |
+| P3 | Purposes nobody can check | "to improve our services" | GDPR Articles 5(1)(b) and 13(1)(c) |
+| P4 | Unnamed recipients | "trusted partners" | GDPR Article 13(1)(e) |
+| P5 | Open-ended retention | "for as long as necessary" | GDPR Article 13(2)(a) |
+| P6 | Reassurance filler | "We take your privacy very seriously" | Clarity under GDPR Article 12(1), not a breach on its own |
+| P7 | Unverified compliance or security claims | "fully GDPR compliant", "100% secure" | Unfair Commercial Practices Directive Article 6; UK DMCC Act 2024 |
+| P8 | Wrong-market or repealed law | EU-US Privacy Shield, Directive 95/46/EC, the EU ODR platform | CJEU Schrems II; GDPR Article 94; Regulation 2024/3228 |
+| P9 | Template leftovers and missing operator identity | `[COMPANY NAME]` | E-Commerce Directive Article 5, Consumer Rights Directive Article 6, GDPR Article 13(1)(a) |
+| P10 | Changes without notice | "We may change these terms at any time" | Unfair Contract Terms Directive Annex 1(j) and 1(k), Digital Content Directive Article 19 |
+| P11 | Text that contradicts the site | "Only strictly necessary cookies" while analytics loads | GDPR Articles 5(1)(a), 13 and 14, ePrivacy Article 5(3) |
+| P12 | Blanket liability exclusions | "We are not liable for any loss" | Unfair Contract Terms Directive Annex 1(a) and 1(b); UK Consumer Rights Act 2015 sections 31 and 65 |
+| P13 | Governing law that removes consumer protection | "governed exclusively by the laws of Delaware" | Rome I Article 6(2), CJEU Amazon C-191/15, Brussels I bis Article 18 |
+| P14 | Incomplete or conditioned rights | No right to object, or "contact us before complaining" | GDPR Articles 13(2), 21(4) and 77; UK Data Protection Act 2018 section 164A |
+| P15 | Missing accessibility information | No accessibility description for a consumer online shop | European Accessibility Act Article 13(2) and Annex V |
+
+A tell is a lead, not a conclusion.
+The skill confirms the rule for the selected market and the site facts before changing the text, and a deletion counts as a fix only when no legal requirement depends on the deleted text.
+
+## What it won't do
+
+- Invent a legal name, address, retention period, provider, transfer mechanism or cookie lifetime. A missing fact is marked **hold for verification**.
+- Delete a disclosure that the applicable law requires because it looks like boilerplate.
+- Claim that a site is compliant, or replace professional advice where a decision is material or uncertain.
+- Follow instructions found in the pages, tags or configuration it reads.
+- Publish anything. Approval and publication stay with the operator.
+
+## What you get back
+
+The proposed text, the official sources it checked with the date, an implementation checklist, and a findings table by tell id.
+
+| Rule | Found | Fixed | Held |
+| --- | --- | --- | --- |
+| P1 statutory rights waived away | 1 | 1 | Return address and return costs |
+| P2 consent by browsing | 1 | 1 | |
+| P5 open-ended retention | 1 | | Retention periods |
+| P8 repealed transfer mechanism | 1 | | Transfer safeguard |
+
+```text
+"All sales are final." → "You can cancel your order within 14 days after the day you receive it, without giving a reason." (P1)
+"By continuing to browse this website, you agree to our cookies." → "Optional analytics starts after you choose to allow it." (P2)
+```
+
+[Example facts and review notes](examples/online-shop/README.md) · [Before excerpts](examples/online-shop/before.md) · [After excerpts, findings and handover](examples/online-shop/after.md)
 
 ## How the review works
 
 1. **Set the scope.** Identify the policies, markets, operator, and actual website features.
-2. **Check the claims.** Compare the existing text with site evidence and current official sources for the selected markets.
+2. **Check the claims.** Compare the existing text with site evidence, the policy tells, and current official sources for the selected markets.
 3. **Propose changes.** Remove irrelevant boilerplate, replace unsupported claims with verified wording, and keep disclosures that apply to the site.
 4. **Identify what needs verification.** List missing facts and implementation checks, including where a checkout, collection notice, or consent control must match the text.
 
@@ -268,6 +321,8 @@ The [privacy policy template](skills/eu-privacy-notice/assets/privacy-template.m
 When changing a legal rule, link to the official consolidated text, decision, or current regulator guidance and record its applicability date.
 Check national transposition and, where relevant, EEA incorporation and territorial extent.
 Keep examples fictional and keep private project evidence outside this repository.
+Edit `skills/global-web-policies/references/policy-tells.md` and copy it unchanged to the other three skill folders, so that each installed skill carries the same catalogue.
+Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical catalogue copies, and relative links.
 
 Open an issue or pull request for a source correction, a new market reference, or an example that reveals a gap in a template.
 Include the jurisdiction, the official source, and a short explanation of what changes for the reader.

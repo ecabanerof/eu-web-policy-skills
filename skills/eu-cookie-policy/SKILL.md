@@ -9,6 +9,7 @@ Read [European device access, consent, and national sources](references/legal-ba
 For a draft or rewrite, assemble the [cookie notice, banner and preferences template](assets/cookies-template.md).
 Use the matching [business profiles](references/business-profiles.md) for SaaS, AI services, e-commerce, creative and professional sites, or restaurants and food sales.
 Combine profiles and inventory each operation by route and purpose.
+For a review, check the existing text against the [policy tells](references/policy-tells.md) and tag each finding with its id.
 
 ## Start with the site
 
@@ -43,6 +44,7 @@ For a review, begin with the supplied notice and controls.
    Check rejection visibility, granularity, and ease of withdrawal for the relevant markets.
    When runtime evidence is unavailable, record the missing observation and provide a test plan.
 5. Return the policy or text review, observed and unresolved inventory rows, separate implementation checks, and official sources with the date checked.
+   For a review, list findings by tell id in a `Rule | Found | Fixed | Held` table and show each rewritten sentence as `"before" → "after" (Pn)`.
    Write in plain English and flag a missing required local-language version as a publication blocker.
    Mark unresolved device access rules, relevant behavior or a materially incomplete inventory as **hold for verification**.
    Keep unknown items and missing runtime checks outside the proposed public text.

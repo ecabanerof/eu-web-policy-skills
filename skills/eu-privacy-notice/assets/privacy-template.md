@@ -34,6 +34,13 @@ Explain the applicable rights and how to exercise them.
 For a consent-based purpose, say how to withdraw consent using the actual control.
 For other rights, give a usable contact path.
 
+Where the notice relies on legitimate interests or public interest, or uses data for direct marketing, present the right to object on its own, separately from the other rights.
+
+> **Your right to object.** You can object at any time to our use of your information based on our legitimate interests, and to its use for direct marketing.
+> To object, {{verified channel or control}}.
+
+Adapt the example to the processing that actually relies on those grounds.
+
 > You can lodge a complaint with a data protection authority, including in the EU country where you usually live, work or believe the infringement occurred.
 
 Use this example for an applicable EU or EEA GDPR notice and adapt the reference to the relevant authority and territory.

@@ -9,6 +9,7 @@ Read [European and national sources](references/legal-basis.md) for the selected
 For a draft or rewrite, assemble the relevant sections from the [terms template](assets/terms-template.md).
 Use the matching [business profiles](references/business-profiles.md) for SaaS, AI services, e-commerce, creative and professional sites, or restaurants and food sales.
 Combine profiles when the site has features from more than one.
+For a review, check the existing text against the [policy tells](references/policy-tells.md) and tag each finding with its id.
 
 ## Start with the site
 
@@ -41,6 +42,7 @@ For a review, start with the supplied text and flag missing facts alongside the 
 4. Draft only clauses triggered by the facts.
    For a brochure or contact site, focus on operator information, site use, intellectual property, and links or embeds.
    For B2C contracts, check product type, mandatory pre-contract information, total pricing and renewals, checkout, confirmation, statutory conformity, complaints, and withdrawal rules.
+   For consumer e-commerce in the EU, check the accessibility information required by the European Accessibility Act unless the operator is a microenterprise.
    For B2B terms, check business status and the specific allocation of risk.
    Include platform-specific duties only after checking the platform's role.
 5. Preserve mandatory consumer rights and jurisdiction.
@@ -48,6 +50,7 @@ For a review, start with the supplied text and flag missing facts alongside the 
    If a withdrawal right applies, verify the deadline and start event, form, operational process, and any applicable online withdrawal function.
    Verify the conditions of any exception against the real product and checkout flow.
 6. Return the proposed copy or a clause-level review, a separate implementation checklist, official sources, and unresolved facts.
+   For a review, list findings by tell id in a `Rule | Found | Fixed | Held` table and show each rewritten sentence as `"before" → "after" (Pn)`.
    Write in plain English and flag a missing required local-language version as a publication blocker.
    Mark any draft with material unresolved facts or national rules as **hold for verification**.
    Where essential details are missing, provide usable sections supported by known facts and name the omissions outside the draft.

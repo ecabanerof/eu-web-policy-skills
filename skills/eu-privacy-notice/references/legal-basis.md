@@ -1,6 +1,6 @@
 # Website privacy and transparency in Europe
 
-Baseline checked on 9 November 2026.
+Baseline checked on 9 November 2026, with the right to object and UK complaints entries updated on 2 December 2026.
 Recheck the applicable law and current regulator guidance before delivering a new review.
 
 ## EU GDPR baseline
@@ -24,6 +24,7 @@ Recheck the applicable law and current regulator guidance before delivering a ne
   Under Article 77, that includes in particular the Member State of habitual residence, place of work, or alleged infringement.
   Verify any named authority using the [EDPB member directory](https://www.edpb.europa.eu/about-edpb/our-members_en).
   Do not condition the right to complain on first contacting the controller.
+- Where processing relies on Article 6(1)(e) or (f) or is for direct marketing, Article 21(4) requires the right to object to be brought to the person's attention explicitly and presented clearly and separately from other information.
 - Check actual recipient roles, entities and access locations, including support and onward access.
   If there is a Chapter V transfer, identify the verified mechanism and applicable information about safeguards and how to obtain or access them.
   Check the Commission's [adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) and [SCC Decision 2021/914](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj).
@@ -39,6 +40,9 @@ Recheck the applicable law and current regulator guidance before delivering a ne
 - **Iceland, Liechtenstein and Norway.** Check the GDPR's application under the [EEA Agreement](https://www.efta.int/about-efta/legal-documents/eea-legal-texts), including relevant adaptations and local laws.
   Use the [EDPB directory](https://www.edpb.europa.eu/about-edpb/our-members_en) for the local authorities.
 - **United Kingdom.** Check the [UK GDPR](https://www.legislation.gov.uk/eur/2016/679/contents), [Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/contents) and [Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18/contents).
+  Most Part 5 changes commenced on 5 February 2026 under SI 2026/82.
+  Since 19 June 2026, [section 164A of the Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2025/18/section/103) requires controllers to facilitate data protection complaints, for example with an electronic complaint form, and to acknowledge them within 30 days.
+  Describe that route in the notice without presenting it as a condition for complaining to the ICO.
   Verify current amendments and commencement and consult the [ICO's right-to-be-informed guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/).
   Use the [ICO transfer guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-guide-to-international-transfers/) for UK restrictions and safeguards.
   Assess EU GDPR scope separately where both regimes might apply.

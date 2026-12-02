@@ -1,6 +1,6 @@
 # Cookies, terminal access, and consent
 
-Baseline checked on 9 November 2026.
+Baseline checked on 9 November 2026, with the UK exceptions updated on 2 December 2026.
 Verify the current national rule and guidance for each applicable market at the time of use.
 
 ## EU baseline
@@ -26,6 +26,10 @@ Verify the current national rule and guidance for each applicable market at the 
 - **Iceland, Liechtenstein and Norway.** Check [EEA incorporation and national implementation](https://www.efta.int/eealaw) of the relevant instrument and amendments.
   Verify the local terminal-access rules and guidance in force, such as the [Norwegian communications regulator's cookie guidance](https://nkom.no/internett/informasjonskapsler-cookies) for Norway.
 - **United Kingdom.** Check [PECR Regulation 6](https://www.legislation.gov.uk/uksi/2003/2426/regulation/6) as amended, the relevant commencement dates, and the [ICO's storage and access guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-pecr-rules).
+  Since 5 February 2026, [Data (Use and Access) Act 2025, Schedule 12](https://www.legislation.gov.uk/ukpga/2025/18/schedule/12) inserts Schedule A1 into PECR.
+  Its exceptions cover statistical storage or access used only to improve the service, settings that keep the site's appearance or functions, and emergency location.
+  The statistical and appearance exceptions apply only when the user receives clear and comprehensive information and a simple, free means of objecting and does not object.
+  Advertising and other non-exempt purposes still need consent.
   Verify the specific conditions of any exception, including information or objection controls where required.
   Assess UK GDPR processing separately.
 - **Switzerland.** Check Article 45c of the Telecommunications Act, the [Federal Act on Data Protection](https://www.fedlex.admin.ch/eli/cc/2022/491/en), and the [FDPIC's cookie guidance](https://www.edoeb.admin.ch/en/guidelines-on-data-processing-using-cookies).

@@ -9,6 +9,7 @@ Read [European privacy and national sources](references/legal-basis.md) before d
 For a draft or rewrite, use the [privacy policy and short notice template](assets/privacy-template.md).
 Use the matching [business profiles](references/business-profiles.md) for SaaS, AI services, e-commerce, creative and professional sites, or restaurants and food sales.
 Combine profiles by actual processing purpose and reuse shared facts.
+For a review, check the existing text against the [policy tells](references/policy-tells.md) and tag each finding with its id.
 
 ## Start with the site
 
@@ -35,6 +36,7 @@ For a review, begin with the supplied notice and separate facts to verify from t
    Distinguish a public claim about a provider from its actual entity, role, configuration and transfer safeguards.
 4. Cover the applicable transparency disclosures and delivery timing, including GDPR Article 13 or 14 where that GDPR applies.
    Include applicable complaint rights, practical rights channels, and any conditional disclosures about indirect collection, required data, automated decisions, or transfers.
+   Where Article 21 applies, present the right to object explicitly and separately from the other rights.
    Match rights, complaint routes, transfer safeguards and any required notice languages to each applicable regime.
    Separate market-specific details where a single notice would obscure which rights or contacts apply.
    Provide concise collection-point notices where appropriate and link to the full notice.
@@ -42,6 +44,7 @@ For a review, begin with the supplied notice and separate facts to verify from t
    Record the provision, applicability date, and date checked.
    Flag missing facts and unresolved legal questions rather than inventing a basis, vendor, retention period, transfer mechanism, or authority.
 6. Return the notice or text review, the processing map, an implementation checklist, and sources.
+   For a review, list findings by tell id in a `Rule | Found | Fixed | Held` table and show each rewritten sentence as `"before" → "after" (Pn)`.
    Write in plain English and flag a missing required local-language version as a publication blocker.
    Mark material unknowns as **hold for verification**.
    Draft substantiated sections and list gaps outside the proposed public notice.

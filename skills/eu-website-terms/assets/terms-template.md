@@ -64,12 +64,34 @@ Explain subscription cancellation separately, including when access and billing 
 Describe remedies for faulty, incorrect or late orders and how to report a problem.
 Preserve applicable statutory rights across all sections.
 
+## Liability
+
+Use this section only where the operator limits its liability.
+Start with what the limitation does not cover, then state the limitation that the facts and the applicable fairness rules support.
+
+> Nothing in these terms excludes or limits our liability for death or personal injury caused by our negligence, for fraud, or for anything else that the law does not allow us to exclude or limit.
+> Nothing in these terms affects your statutory rights as a consumer.
+
+For business customers, fit any cap to the national reasonableness or fairness test and keep it out of consumer terms.
+
+## Accessibility
+
+Use this section for consumer e-commerce services in the EU unless the operator is a microenterprise.
+Describe the service, explain what users need to know to operate it, and explain how it meets the applicable accessibility requirements.
+Link to an accessibility statement instead when that document contains the same information.
+Base the description on an actual accessibility assessment and list any unverified point outside the draft.
+
 ## Changes and complaints
 
 For an ongoing contract, explain which changes can be made, how users will be informed, and their applicable options.
 Give the actual complaint channel and any required dispute resolution information.
 If a governing-law clause is needed, account for mandatory consumer rights and available courts under the relevant rules.
 
+For a one-off sale, changes to these terms apply only to orders placed after the changed terms are published.
+For an ongoing contract, state the valid reasons for a change, how much notice users receive and how, and how they can end the contract before the change applies.
+
+> These terms are governed by {{verified governing law}}.
+> If you are a consumer, you keep the protection of the mandatory rules of the country where you live, and you may be able to bring proceedings in the courts there.
 > Nothing in these terms limits the mandatory rights that apply to you as a consumer.
 
-Include this sentence only where a consumer module applies and review the surrounding clauses for consistency.
+Include the consumer sentences only where a consumer module applies and review the surrounding clauses for consistency.

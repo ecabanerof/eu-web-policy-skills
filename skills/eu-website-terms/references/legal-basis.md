@@ -1,6 +1,6 @@
 # Website terms and consumer contracts
 
-Baseline checked on 9 November 2026.
+Baseline checked on 9 November 2026, with the accessibility and UK subscription rows updated on 2 December 2026.
 For a new draft, open the current official texts and verify which version applies to the planned launch or contract date.
 Distinguish regulations, transposed directives, court decisions, and regulator guidance.
 
@@ -14,6 +14,7 @@ Distinguish regulations, transposed directives, court decisions, and regulator g
 | What protections apply to goods and digital offerings? | [Sale of Goods Directive 2019/771](https://eur-lex.europa.eu/eli/dir/2019/771/oj) and [Digital Content and Digital Services Directive 2019/770](https://eur-lex.europa.eu/eli/dir/2019/770/oj). Check national conformity periods, remedies, updates, and the scope for digital offerings supplied against personal data. |
 | Which country's law and courts apply? | [Rome I, Article 6](https://eur-lex.europa.eu/eli/reg/2008/593/oj) and [Brussels I bis, Articles 17–19](https://eur-lex.europa.eu/eli/reg/2012/1215/oj). Check directed activities and exceptions. Assess choice of law and jurisdiction separately. Preserve mandatory protections and eligible consumer forums. |
 | What dispute channel should be described? | [Regulation 2024/3228](https://eur-lex.europa.eu/eli/reg/2024/3228/oj) discontinued the EU ODR platform and repealed the old regulation from 20 July 2025. Verify current national ADR disclosure duties and participation before naming a body. |
+| Must the terms describe accessibility? | [European Accessibility Act, Directive 2019/882](https://eur-lex.europa.eu/eli/dir/2019/882/oj), Article 13(2) and Annex V, applicable from 28 June 2025. Consumer e-commerce services must explain how they meet the accessibility requirements in the general terms and conditions or an equivalent document. Microenterprises providing services are exempt under Article 4(5). Verify the national transposition and the market surveillance authority. |
 | Is the operator actually an intermediary or marketplace? | [Digital Services Act 2022/2065](https://eur-lex.europa.eu/eli/reg/2022/2065/oj) and Consumer Rights Directive Article 6a. Check the intermediary role and specific exemptions before adding terms, moderation, or trader-disclosure duties. |
 
 ## EU implementation checks for online B2C
@@ -40,6 +41,8 @@ Distinguish regulations, transposed directives, court decisions, and regulator g
   Verify the governing-law and forum rules separately before using EU clauses.
 - **United Kingdom.** Start with the [Consumer Contracts Regulations 2013](https://www.legislation.gov.uk/uksi/2013/3134/contents), [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/contents), and [government distance-selling guidance](https://www.gov.uk/online-and-distance-selling-for-businesses).
   Check territorial extent, current rules and [commencement of subscription rules](https://www.gov.uk/government/publications/subscription-contracts) for the actual contract date.
+  The subscription contracts regime in the Digital Markets, Competition and Consumers Act 2024 was not in force on the baseline date, and the government's April 2026 consultation response anticipated commencement in spring 2027.
+  The Act's unfair commercial practices rules have applied since 6 April 2025.
   Where the trader targets consumers in the EU, elsewhere in the EEA or in other markets, assess the applicable protections separately.
 - **Switzerland.** Start with the [Federal SME Portal's e-commerce guidance](https://www.kmu.admin.ch/en/statutory-obligations-swiss-and-european-e-commerce-laws), then verify the applicable federal law on seller disclosure, electronic contracting, guarantees and return or withdrawal terms.
   Check the actual offer and the destination market before drafting a return or withdrawal clause.

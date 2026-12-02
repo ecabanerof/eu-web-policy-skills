@@ -60,7 +60,9 @@ Keep credentials, customer records and nonpublic business facts out of external 
 ## Draft or review the requested documents
 
 For drafting, assemble only the selected sections of the [policy pack template](assets/policy-pack-template.md).
-When reviewing existing wording, show short before-and-after excerpts for the material changes where they help the operator review the proposal.
+When reviewing existing wording, check it against the [policy tells](references/policy-tells.md) and tag each finding with its id.
+List findings in a `Rule | Found | Fixed | Held` table and show each rewritten sentence as `"before" → "after" (Pn)`.
+Show short before-and-after excerpts for the material changes where they help the operator review the proposal.
 Explain which clauses should be removed or replaced and why, with the supporting site fact or official source.
 Record unresolved claims in the handover and draft only the wording supported by the evidence.
 
