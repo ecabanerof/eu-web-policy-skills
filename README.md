@@ -1,7 +1,7 @@
 # Website Terms, Privacy Policy, and Cookie Policy Skills
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="A cookie notice before and after review: consent by continued browsing becomes an analytics choice with a Cookie settings button">
+  <img src="assets/banner.svg" width="100%" alt="A policy page marked up like a legal redline: consent by browsing, open-ended retention and a no-refunds clause are struck through, tagged P2, P5 and P1, and replaced with compliant wording or held for the operator">
 </p>
 
 <p align="center">Open-source agent skills that make website terms, privacy policies, and cookie policies meet the law that applies to the site.</p>
