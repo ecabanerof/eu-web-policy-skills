@@ -6,6 +6,8 @@ Each skill combines an editable template with prompts for verifying business fac
 
 ![A laptop, a world globe, and a stack of tabbed policy documents on a desk](assets/website-policy-drafting-banner.jpg)
 
+[![Web Policy Skills on Skills.sh](https://skills.sh/b/ecabanerof/eu-web-policy-skills)](https://skills.sh/ecabanerof/eu-web-policy-skills)
+
 Install the four skills with the skills.sh CLI.
 
 ```sh
