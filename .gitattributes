@@ -1,0 +1,3 @@
+# Count the skills and templates, not the maintenance script, in GitHub's language stats.
+scripts/** linguist-vendored
+*.md linguist-detectable
