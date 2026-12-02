@@ -6,7 +6,7 @@
 
 <p align="center">Open-source agent skills for website terms and conditions, privacy policies, and cookie policies.</p>
 
-<p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills"><img src="https://skills.sh/b/ecabanerof/eu-web-policy-skills" alt="skills.sh"></a></p>
+<p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills">View on Skills.sh</a></p>
 
 Choose the documents you need, describe what your website does, and name the markets you want to cover.
 Each skill combines an editable template with prompts for verifying business facts, checking official legal sources, and identifying implementation work.
