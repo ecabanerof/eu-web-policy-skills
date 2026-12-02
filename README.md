@@ -1,20 +1,35 @@
 # Website Terms, Privacy Policy, and Cookie Policy Skills
 
-**Web Policy Skills** is an open-source collection of AI agent skills for drafting and reviewing website terms and conditions, privacy policies, and cookie policies in plain English.
+<p align="center">
+  <img src="assets/website-policy-drafting-banner.jpg" width="100%" alt="A laptop, a world globe, and a stack of tabbed policy documents on a desk">
+</p>
+
+<p align="center">Open-source agent skills for website terms and conditions, privacy policies, and cookie policies.</p>
+
+<p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills"><img src="https://skills.sh/b/ecabanerof/eu-web-policy-skills" alt="skills.sh"></a></p>
+
 Choose the documents you need, describe what your website does, and name the markets you want to cover.
 Each skill combines an editable template with prompts for verifying business facts, checking official legal sources, and identifying implementation work.
 
-![A laptop, a world globe, and a stack of tabbed policy documents on a desk](assets/website-policy-drafting-banner.jpg)
+## Use it
 
-[![Web Policy Skills on Skills.sh](https://skills.sh/b/ecabanerof/eu-web-policy-skills)](https://skills.sh/ecabanerof/eu-web-policy-skills)
+Give your agent the repository link and describe the policies you want it to draft or review.
 
-Install the four skills with the skills.sh CLI.
-
-```sh
-npx skills add ecabanerof/eu-web-policy-skills --skill '*'
+```text
+Use https://github.com/ecabanerof/eu-web-policy-skills to review my online shop's policies.
+We sell to consumers in the United Kingdom.
+Review the terms, privacy policy, and cookie policy.
+Show the key changes and tell me what I still need to verify.
 ```
 
-[Before and after](#before-and-after) · [Install one skill](#install-and-use) · [Choose your markets](#choose-your-scope) · [Example prompts](#example-prompts)
+Share the current policy text or public URLs if you want a review.
+For recurring use, see [installation](#install-and-use).
+
+## For agents
+
+Open the [global-web-policies skill](https://raw.githubusercontent.com/ecabanerof/eu-web-policy-skills/main/skills/global-web-policies/SKILL.md) and follow it for the user's selected markets and documents.
+For a focused European review, use the relevant skill in the table below.
+Resolve references and templates relative to the selected `SKILL.md` and ask the user for any facts needed to complete the review.
 
 ## Before and after
 
@@ -22,7 +37,9 @@ A fictional UK shop sells stationery online.
 Its checkout shows the price and delivery charge, and its analytics starts after the visitor allows it.
 Here is how a review changes three excerpts using those facts.
 
-![Before and after excerpts for a fictional UK shop showing how the review corrects returns, describes why the shop uses customer data, and explains when optional analytics starts](assets/policy-review-before-after.svg)
+<p align="center">
+  <img src="assets/policy-review-before-after.svg" width="100%" alt="Before and after excerpts from a UK shop covering returns, how the shop uses customer data, and when optional analytics starts">
+</p>
 
 The review replaces the blanket returns clause, removes unsupported marketing claims, and describes the actual cookie choice.
 The return address, retention periods, and analytics inventory remain in the handover for the operator to verify. [Example facts and review notes](examples/online-shop/README.md) · [Before excerpts](examples/online-shop/before.md) · [After excerpts and handover](examples/online-shop/after.md)
@@ -68,6 +85,12 @@ If you ask for a worldwide review, give the countries you serve or launch first 
 The handover identifies what it verified and which markets or decisions still need evidence.
 
 ## Install and use
+
+Install all four skills with the skills.sh CLI.
+
+```sh
+npx skills add ecabanerof/eu-web-policy-skills --skill '*'
+```
 
 To install only the global skill, use the `--skill` option.
 You can substitute any skill name from the table above.
