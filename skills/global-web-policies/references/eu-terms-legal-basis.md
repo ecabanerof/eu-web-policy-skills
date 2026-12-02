@@ -1,6 +1,6 @@
 # Website terms and consumer contracts
 
-Baseline checked on 9 November 2026, with the accessibility and UK subscription rows updated on 2 December 2026.
+Baseline checked on 9 November 2026, with accessibility, UK subscriptions and EU AI rules updated on 2 December 2026.
 For a new draft, open the current official texts and verify which version applies to the planned launch or contract date.
 Distinguish regulations, transposed directives, court decisions, and regulator guidance.
 
@@ -31,6 +31,24 @@ Distinguish regulations, transposed directives, court decisions, and regulator g
   Verify [notified transposition measures](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32023L2673), the national text in force, scope, and any exceptions.
   Where applicable, verify ongoing access during the withdrawal period, the initiation and confirmation controls, and the acknowledgment on a durable medium.
   Keep statutory withdrawal distinct from cancellation of ongoing renewals.
+
+## EU AI services and media tools
+
+- Identify the actual feature, whether the operator provides or deploys the system, and the EU territorial scope under Article 2, including relevant use of outputs in the EU.
+  Use the [consolidated AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1689-20260727) and [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744) to verify the applicable text and dates.
+- From 2 December 2026, Articles 5(1)(ba), 5(1)(bb), 5(1a) and 5(1b) address systems that generate or manipulate covered non-consensual intimate or sexually explicit material depicting identifiable people or covered child sexual abuse material.
+  For placing a system on the market or putting it into service, check the intended purpose and the separate test for outcomes that are reasonably foreseeable and reproducible without major technical changes when safeguards are inadequate.
+  For use, check whether the deployer uses the system to generate or manipulate the covered material.
+  Check the statutory scope, exclusions and any relevant national-law defence before reaching a conclusion.
+  Where consent is relevant under point (ba), verify that the depicted person gave free, specific, informed, unambiguous and explicit consent to that generation or manipulation independently of the uploader's acceptance of terms.
+- Treat a potentially prohibited feature or an unresolved safeguards issue as an implementation and legal review item for that feature.
+  Keep the affected feature on hold and use redacted product descriptions or control evidence for the review.
+  An acceptable-use clause or a content label cannot make a prohibited practice lawful.
+- Check Article 50 obligations separately using the [Commission's guidance on AI transparency](https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations).
+  Check who must disclose direct AI interaction or label covered content at first interaction or exposure, and who must mark synthetic outputs in a machine-readable format.
+  Article 50 generally applies from 2 August 2026.
+  Under Article 111(4), providers of covered systems placed on the market before that date had until 2 December 2026 to comply with Article 50(2).
+  Record the required interface notices or technical work separately from the terms.
 
 ## European market checks
 

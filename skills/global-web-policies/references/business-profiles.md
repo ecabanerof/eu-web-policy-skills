@@ -22,7 +22,8 @@ Use local variants where a different entity sells the plan, the consumer's cance
 
 - **Terms.** Identify the feature, role of each provider or operator, input permissions, output terms and supported uses.
   Verify relevant disclosures, labelling and consumer protection requirements and locate them in the actual interface.
-  For an EU market, check [AI Act Article 50](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act) where relevant.
+  For features potentially within EU scope, use the [AI Act checks](eu-terms-legal-basis.md#eu-ai-services-and-media-tools) for prohibited practices and transparency.
+  Record any potentially prohibited feature, required notice or required marking as a product or legal review item in the handover.
 - **Privacy.** Map prompts, uploads, outputs, feedback and usage data by plan and processing route.
   Verify what external models and connected tools receive, the entity and role, data location, staff or vendor review, retention and deletion.
   Separate delivering the feature from safety, evaluation, training and other secondary purposes.

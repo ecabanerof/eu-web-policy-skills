@@ -140,20 +140,63 @@ The handover identifies what it verified and which markets or decisions still ne
 
 ## Install and use
 
-Install all four skills with the skills.sh CLI.
+Choose the installation method for the app you use.
+Start with `global-web-policies` if you want to cover terms, privacy and cookies together.
+
+| App | How to install |
+| --- | --- |
+| OpenAI Codex | [Install from the terminal](#install-from-the-terminal) with `-a codex` |
+| Claude Code | [Install from the terminal](#install-from-the-terminal) with `-a claude-code` |
+| Claude web and Cowork | [Download a skill ZIP](#upload-to-claude) and enable it in your Claude account |
+| Anthropic API | [Upload a skill ZIP](#use-with-the-anthropic-api) using the Skills API |
+| Grok Build | [Install from the terminal](#install-from-the-terminal) with `-a grok` for the TUI, or [load the local plugin](#load-the-plugin-in-grok-build) in the Agents Window |
+
+### Install from the terminal
+
+Run the [Skills.sh CLI](https://github.com/vercel-labs/skills) from the project where you want the skills and select your agent.
+The CLI requires Node.js 22.20 or later.
 
 ```sh
 npx skills add ecabanerof/eu-web-policy-skills --skill '*'
 ```
 
-To install only the global skill, use the `--skill` option.
-You can substitute any skill name from the table above.
+Use `-a` to select an agent directly and `-g` to install for your user across projects.
+For example, install only the global skill for Codex with the following command.
 
 ```sh
-npx skills add ecabanerof/eu-web-policy-skills --skill global-web-policies
+npx skills add ecabanerof/eu-web-policy-skills --skill global-web-policies -a codex
 ```
 
-In Codex, invoke `$global-web-policies` and describe the website, markets, and policies you want.
+Invoke `$global-web-policies` in Codex or `/global-web-policies` in Claude Code and the Grok Build TUI.
+Describe your website, the markets it serves, and the policies you want to draft or review.
+
+### Upload to Claude
+
+Download a version 1.1.0 ZIP for each skill you want to enable.
+
+| Skill | Download |
+| --- | --- |
+| Terms, privacy and cookies for any market | [global-web-policies.zip](https://raw.githubusercontent.com/ecabanerof/eu-web-policy-skills/main/downloads/global-web-policies.zip) |
+| European website terms | [eu-website-terms.zip](https://raw.githubusercontent.com/ecabanerof/eu-web-policy-skills/main/downloads/eu-website-terms.zip) |
+| European privacy notices | [eu-privacy-notice.zip](https://raw.githubusercontent.com/ecabanerof/eu-web-policy-skills/main/downloads/eu-privacy-notice.zip) |
+| European cookie policies | [eu-cookie-policy.zip](https://raw.githubusercontent.com/ecabanerof/eu-web-policy-skills/main/downloads/eu-cookie-policy.zip) |
+
+In Claude, enable the capability to create and edit files, then open **Customize → Skills → Create skill → Upload a skill** and choose the ZIP.
+Enable the uploaded skill and mention its name when describing your site and markets.
+Cowork loads skills enabled for your Claude account.
+See the [Claude upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [Cowork skill instructions](https://code.claude.com/docs/en/skills#skills-in-cowork-and-cloud-sessions).
+
+### Use with the Anthropic API
+
+Upload an individual ZIP through the Skills API and use the returned skill ID as a custom skill in the Messages API container with code execution enabled.
+Configure access to official sources in your integration or supply the applicable source material when checking current law.
+See the [Anthropic Skills API guide](https://platform.claude.com/docs/en/build-with-claude/skills-guide).
+
+### Load the plugin in Grok Build
+
+The root [Agent Plugins manifest](plugin.json) packages all four skills using the open standard.
+To load it locally in the Grok Build Agents Window, clone or extract this repository to `~/.cursor/plugins/local/eu-web-policy-skills/` so that `plugin.json` is at the top level, then restart Grok Build.
+See the [Grok Build local plugin guide](https://docs.grok.com/build/agents-window/plugins#test-plugins-locally).
 
 ### Install manually from GitHub
 
@@ -165,10 +208,14 @@ git clone https://github.com/ecabanerof/eu-web-policy-skills.git
 
 1. Choose a folder under [`skills/`](skills) and copy the complete folder into your agent's skills directory.
    Keep `SKILL.md`, `assets/`, and `references/` together so the templates and legal sources remain available.
-2. In Codex, place the folder in `.agents/skills/` in your project or `~/.agents/skills/` for user-level installation.
-   The official documentation lists the supported locations and invocation methods. [Codex skills documentation](https://learn.chatgpt.com/docs/build-skills)
+2. Place the folder in your agent's project or user skills directory.
 3. Invoke the skill in your agent and describe the website, the markets, and the documents you want.
-   For example, ask Codex to use `$global-web-policies` for the privacy and cookie policies of a store serving California and New York.
+
+| Agent | Project directory | User directory |
+| --- | --- | --- |
+| [Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/` | `~/.agents/skills/` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `~/.claude/skills/` |
+| [Grok Build TUI](https://docs.grok.com/build/features/skills-plugins-marketplaces) | `.grok/skills/` | `~/.grok/skills/` |
 
 The skills use Markdown and require no repository runtime dependencies.
 
@@ -338,6 +385,9 @@ Each skill bundles its references and templates so a standalone installation has
 The shared copies include `policy-tells.md` and `model-policies.md` from the global skill, `jurisdictions.md` from [JURISDICTIONS.md](JURISDICTIONS.md), and the global skill's `eu-*-legal-basis.md` from each European skill's `legal-basis.md`.
 Edit the source file and copy it unchanged to each copy listed in [`scripts/validate.py`](scripts/validate.py).
 Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical copies, links to the repository from inside a skill, and relative links.
+When changing a skill, stage any new skill files and regenerate the downloadable ZIPs with `python scripts/package_skills.py`.
+When releasing a new version, update the version in the plugin manifest and the download section before generating the ZIPs.
+Run `python scripts/package_skills.py --check` to verify that the ZIPs match the source folders and the manifest version.
 
 Open an issue or pull request for a source correction, a new market reference, or an example that reveals a gap in a template.
 Include the jurisdiction, the official source, and a short explanation of what changes for the reader.

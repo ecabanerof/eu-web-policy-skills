@@ -27,8 +27,8 @@ Ask which uses the service supports or restricts and which interfaces display AI
 **Draft** the feature's scope, permitted uses, input permissions, output terms, and appropriate user review of results.
 Verify the terms for submitted content and any rights or claims concerning the output.
 Keep training or other secondary use distinct from the permissions needed to deliver the feature and reconcile those statements with the privacy notice.
-Assess the relevant provider or deployer role and any disclosure, marking or labelling obligations under [AI Act Article 50](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act) where it applies.
-Identify the interface where a required disclosure or label belongs.
+For features potentially within EU scope, use the [AI Act checks](legal-basis.md#eu-ai-services-and-media-tools) before drafting the acceptable-use and transparency sections.
+Record any potentially prohibited feature, required notice or required marking as a product or legal review item in the handover.
 
 Example for a verified writing assistant.
 

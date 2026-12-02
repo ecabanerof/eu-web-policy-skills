@@ -178,7 +178,9 @@ The goal is wording that meets the applicable law and matches what the site actu
   Wording derived from observed behaviour on the routes in scope, with the observation recorded in the handover.
   Each period, provider, category and contact stated the same way everywhere it appears across the terms, privacy policy, cookie policy and banner.
 - **Hold when.**
-  There is no runtime or configuration evidence, in which case provide a test plan.
+  A contradiction between two documents or sections is confirmed by the text alone, so report it as a finding.
+  Hold only the choice of the correct value until the operator or the evidence confirms it.
+  A claim about what the site does needs runtime or configuration evidence, and without it provide a test plan.
 
 ## P12 Blanket liability exclusions
 

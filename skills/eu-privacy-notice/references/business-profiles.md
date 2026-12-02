@@ -31,6 +31,8 @@ For each purpose verify the legal grounds, recipient and role, transfers, retent
 Confirm statements about training and deletion against the product settings, vendor arrangements and data paths, including plan differences.
 Where relevant, verify whether profiling or automated decisions trigger specific disclosures and rights.
 Check any additional rules that apply to sensitive data or children's data in inputs, inferences or outputs.
+For uploads or outputs depicting identifiable people other than the user, check the processing of those people's data separately, including applicable GDPR legal grounds, special-category conditions and indirect collection notices.
+For EU features involving intimate or sexually explicit media, assess any requirement for explicit consent from the person depicted under [AI Act Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744) separately from the GDPR assessment.
 For EU GDPR model development and deployment questions, use [EDPB Opinion 28/2024](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-282024-on-certain-data-protection-aspects-related-to_en) and check the facts of the processing.
 
 Example for a verified model request.
