@@ -11,6 +11,12 @@ For questions about your information or to exercise your rights, contact {{verif
 
 Include the representative, data protection officer or joint-controller information where applicable.
 
+## At a glance
+
+For a long notice, offer a short summary of who handles the data, the main purposes, how to exercise rights and where to find the full details.
+Bring prominent or unexpected processing into the summary where relevant, and check that each claim matches the detailed notice.
+Keep the complete disclosures and any information required at collection available to the reader.
+
 ## What we collect and why
 
 Use one entry per processing purpose.
@@ -36,10 +42,11 @@ For other rights, give a usable contact path.
 
 Where the notice relies on legitimate interests or public interest, or uses data for direct marketing, present the right to object on its own, separately from the other rights.
 
-> **Your right to object.** You can object at any time to our use of your information based on our legitimate interests, and to its use for direct marketing.
-> To object, {{verified channel or control}}.
+> **Your right to object.** You can object at any time to processing based on legitimate interests or a public-interest task on grounds relating to your particular situation.
+> You can object at any time to the use of your information for direct marketing, including related profiling.
+> To object, use {{verified channel or control}}.
 
-Adapt the example to the processing that actually relies on those grounds.
+Use only the rights and grounds that apply, and explain any applicable limits under Article 21.
 
 > You can lodge a complaint with a data protection authority, including in the EU country where you usually live, work or believe the infringement occurred.
 

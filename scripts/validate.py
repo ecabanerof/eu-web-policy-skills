@@ -31,8 +31,12 @@ COPIES = {
     "skills/eu-privacy-notice/references/legal-basis.md": [f"{GLOBAL_REFS}/eu-privacy-legal-basis.md"],
     "skills/eu-cookie-policy/references/legal-basis.md": [f"{GLOBAL_REFS}/eu-cookies-legal-basis.md"],
 }
-REPO_URL = "github.com/ecabanerof/eu-web-policy-skills"
+REPO_URLS = (
+    "github.com/ecabanerof/eu-web-policy-skills",
+    "raw.githubusercontent.com/ecabanerof/eu-web-policy-skills",
+)
 LINK = re.compile(r"\]\(([^)\s]+)\)")
+HTML_LINK = re.compile(r"""<(?:a|img)\b[^>]*?\s(?:href|src)=(["'])([^"']+)\1""")
 HEADING = re.compile(r"^#+\s+(.*)$", re.MULTILINE)
 
 
@@ -79,7 +83,8 @@ def check_shared(errors):
 def check_self_contained(errors):
     # Skills must not tell the agent to fetch this repository at runtime.
     for path in sorted(SKILLS.rglob("*.md")):
-        if REPO_URL in path.read_text(encoding="utf-8"):
+        text = path.read_text(encoding="utf-8")
+        if any(url in text for url in REPO_URLS):
             errors.append(f"{path.relative_to(ROOT)}: links to the repository instead of a bundled file")
 
 
@@ -87,11 +92,18 @@ def check_links(errors):
     for page in sorted(ROOT.rglob("*.md")):
         if ".git" in page.parts:
             continue
-        for target in LINK.findall(page.read_text(encoding="utf-8")):
+        text = page.read_text(encoding="utf-8")
+        targets = LINK.findall(text) + [target for _, target in HTML_LINK.findall(text)]
+        relative = page.relative_to(ROOT)
+        bundle = SKILLS / relative.parts[1] if page.is_relative_to(SKILLS) else ROOT
+        for target in targets:
             if re.match(r"^[a-z]+:", target):
                 continue
             path, _, fragment = target.partition("#")
             resolved = (page.parent / path).resolve() if path else page
+            if not resolved.is_relative_to(bundle):
+                errors.append(f"{relative}: link leaves its bundle {target}")
+                continue
             if not resolved.exists():
                 errors.append(f"{page.relative_to(ROOT)}: broken link {target}")
                 continue

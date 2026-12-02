@@ -10,6 +10,9 @@ This website is operated by {{legal operator and jurisdiction}}.
 It provides {{actual site functions}}.
 You can contact us at {{verified contact channel}}.
 
+For a regulated service, verify the legal entity, its role, the authorised activity and jurisdictions, and any required disclosures against the relevant register.
+Explain when a separate regulated agreement takes effect and link to a regulatory disclosures page where appropriate.
+
 Describe permitted use and applicable content rights.
 Use a separate sale or subscription section only where users enter a contract.
 If different companies sell in different markets, identify each seller before the user orders and direct readers to the appropriate terms.
@@ -34,6 +37,8 @@ See {{clear link or heading}} to find the contact and choices for your market.
 | {{verified data and source}} | {{specific purpose}} | {{controller or local equivalent}} | {{verified recipients}} | {{period or criteria}} |
 
 Add applicable legal grounds, transfer disclosures and safeguards, rights and complaint routes to the shared policy or the relevant addendum.
+For a long notice, add a short summary of the operator, main uses, significant or unexpected processing, and the rights contact or controls.
+Check the summary and any collection notice against the detailed disclosures.
 Use a specific intake notice where required.
 Explain how to make a request and describe only rights and processing practices that apply.
 
@@ -47,6 +52,8 @@ Open {{verified control}} to see or change the choices available to you.
 | {{verified identifier}} | {{verified provider}} | {{specific purpose}} | {{verified duration}} | {{observed trigger and control}} |
 
 Use separate copy for prior consent, refusal, or an opt-out where the relevant market and actual controls require it.
+Identify storage methods and lifetimes where they differ and check the role of downstream vendors, including any uses for their own purposes.
+Review cookieless tools for device access and personal data processing as separate questions.
 If a browser-level preference signal is recognised, explain its verified effect only for the relevant processing and market.
 Check initial loads and later requests after the visitor exercises each relevant control.
 

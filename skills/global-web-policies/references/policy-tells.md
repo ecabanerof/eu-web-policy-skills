@@ -10,7 +10,8 @@ The goal is wording that meets the applicable law and matches what the site actu
 
 ## How to use the catalogue
 
-1. Tag every finding with its id, for example `P5`, in the review and the handover.
+1. Tag catalogue findings with their ids, for example `P5`, in the review and the handover.
+   Report other findings with the site evidence and applicable rules.
 2. Classify each finding by its effect:
    **breach** when the wording conflicts with a binding rule that applies,
    **gap** when a required element is missing,
@@ -36,16 +37,18 @@ The goal is wording that meets the applicable law and matches what the site actu
 | P8 | Wrong-market or repealed law | EU-US Privacy Shield, Directive 95/46/EC, a link to the EU ODR platform | Any |
 | P9 | Template leftovers and missing operator identity | `[COMPANY NAME]`, a newsletter or app the site does not have | Any |
 | P10 | Changes without notice | "We may change these terms at any time without notice" | Terms, Privacy |
-| P11 | Text that contradicts the site | "We only use strictly necessary cookies" while an analytics tag loads | Any |
+| P11 | Text that contradicts the site or itself | "We only use strictly necessary cookies" while an analytics tag loads, or a period stated differently in two sections | Any |
 | P12 | Blanket liability exclusions | "We are not liable for any loss or damage" | Terms |
-| P13 | Governing law that removes consumer protection | "These terms are governed exclusively by the laws of Delaware" | Terms |
+| P13 | Governing law or dispute terms that remove consumer protection | "governed exclusively by the laws of Delaware", mandatory arbitration, a class action waiver | Terms |
 | P14 | Incomplete or conditioned rights | No right to object, or "contact us before complaining to a regulator" | Privacy |
 | P15 | Missing accessibility information for consumer e-commerce | No description of how the online shop meets accessibility requirements | Terms |
+| P16 | Legal terms narrowed below their statutory meaning | "We do not sell your data for money" | Privacy, Cookies |
 
 ## P1 Statutory rights waived away
 
 - **Why it fails.**
-  In the EU, consumers have a 14-day right of withdrawal for most distance contracts under [Consumer Rights Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927) Article 9, with only the exceptions in Article 16, and Article 25 makes the rights non-waivable.
+  For EU distance contracts within scope, [Consumer Rights Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927) Article 9 generally provides 14 days to withdraw.
+  Check scope, Article 16 exceptions and national implementation before applying the rule.
   Remedies for non-conforming goods under [Sale of Goods Directive 2019/771](https://eur-lex.europa.eu/eli/dir/2019/771/oj) cannot be excluded to the consumer's detriment under Article 21.
   In the UK, see the [Consumer Contracts Regulations 2013](https://www.legislation.gov.uk/uksi/2013/3134/contents) regulations 29 to 38 and [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/contents) section 31.
 - **Compliant text contains.**
@@ -63,7 +66,7 @@ The goal is wording that meets the applicable law and matches what the site actu
   The [EDPB consent guidelines 05/2020](https://www.edpb.europa.eu/documents/guideline/guidelines-052020-on-consent-under-regulation-2016679_en) state that scrolling or continued browsing is not a clear affirmative action, and [CJEU Planet49, C-673/17](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0673) rejects preselected boxes.
 - **UK difference.**
   Since 5 February 2026, [Data (Use and Access) Act 2025, Schedule 12](https://www.legislation.gov.uk/ukpga/2025/18/schedule/12) inserts Schedule A1 into PECR.
-  First-party statistical storage or access used only to improve the service, and settings that keep the site's appearance or functions, can be exempt when the user receives clear and comprehensive information and a simple, free means of objecting.
+  Apply the [ICO guidance on the exceptions](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/) to verify the conditions for statistical purposes and appearance or functionality settings, including clear information and a simple, free means of objecting.
   Advertising and other non-exempt purposes still need consent.
 - **Compliant text contains.**
   Each purpose, what starts before any choice and why it is exempt, what starts only after consent or only until an objection, and how to change or withdraw the choice using the real control.
@@ -106,8 +109,13 @@ The goal is wording that meets the applicable law and matches what the site actu
 - **Why it matters.**
   This is a **clarity** finding, not a breach on its own.
   GDPR Article 12(1) requires concise, transparent and intelligible information, and filler pushes the required elements further down.
+- **Keep useful definitions.**
+  Preserve short, accurate definitions that clarify who is speaking or what the document covers.
+  A verified legal name followed by its trading name and ("we", "us", or "our"), or a specified site defined as the "Website", is a valid drafting choice.
+  For example, keep `Alder Stationery Ltd, trading as Alder Paper ("Alder Paper", "we", "us", or "our")` when the names and scope are verified.
+  Flag wording for clarity only when it obscures the meaning, and use P9 or P11 if the definition hides the responsible entity or conflicts with another statement.
 - **Fix.**
-  Delete the sentence or replace it with a concrete fact that the notice must contain anyway.
+  Remove unsupported reassurance while keeping any factual content that helps readers understand the policy.
 
 ## P7 Unverified compliance or security claims
 
@@ -139,10 +147,15 @@ The goal is wording that meets the applicable law and matches what the site actu
   The provider must disclose its name, geographic address and contact details under [E-Commerce Directive 2000/31/EC](https://eur-lex.europa.eu/eli/dir/2000/31/oj) Article 5, and a trader must give its identity and address before a distance contract under Consumer Rights Directive Article 6(1)(b) and (c).
   The controller's identity and contact details are required by GDPR Article 13(1)(a).
   Copy about features the site does not have misinforms the reader.
+- **What is not the tell.**
+  In `[COMPANY NAME] Ltd ("we", "us", "our")`, only the placeholder is the problem.
+  Replace it with the verified legal name and keep the defined terms, for example `Alder Stationery Ltd, trading as Alder Paper ("Alder Paper", "we", "us", or "our")`.
 - **Compliant text contains.**
   The verified legal name, geographic address, contact channels, and registry and tax details where required, and only sections for features the site actually offers.
+  When a brand or shorthand is defined, check that it clearly refers to the responsible legal entity for the document's scope.
+  Where different entities are responsible for different activities or markets, identify which entity is responsible for each.
 - **Hold when.**
-  Any of those operator details is missing.
+  A required operator detail or the claimed relationship between a brand and a legal entity cannot be verified.
 
 ## P10 Changes without notice
 
@@ -154,14 +167,16 @@ The goal is wording that meets the applicable law and matches what the site actu
   For one-off sales, that changes apply only to orders placed after publication.
   For ongoing contracts, the valid reasons for change, the advance notice and how it is given, and the right to end the contract before the change applies.
 
-## P11 Text that contradicts the site
+## P11 Text that contradicts the site or itself
 
 - **Why it fails.**
   A notice that does not describe the actual processing breaches the transparency principle in GDPR Article 5(1)(a) and the information duties in Articles 13 and 14.
   A cookie notice that misstates what loads defeats informed consent under ePrivacy Article 5(3).
   A statement about a checkout, refund or feature that the site does not follow can be a misleading action.
+  Two documents or sections that give different facts leave the reader unable to know which applies, for example a consent choice remembered for 12 months in one place and 24 months in another, or a cookie listed under analytics whose described purpose is functional.
 - **Compliant text contains.**
   Wording derived from observed behaviour on the routes in scope, with the observation recorded in the handover.
+  Each period, provider, category and contact stated the same way everywhere it appears across the terms, privacy policy, cookie policy and banner.
 - **Hold when.**
   There is no runtime or configuration evidence, in which case provide a test plan.
 
@@ -174,14 +189,18 @@ The goal is wording that meets the applicable law and matches what the site actu
   Any limitation stated together with what it does not limit: statutory consumer rights, death or personal injury caused by negligence, fraud, and any other liability that the applicable law does not allow to be limited.
   For B2B terms, a limitation fitted to the national reasonableness or fairness test.
 
-## P13 Governing law that removes consumer protection
+## P13 Governing law or dispute terms that remove consumer protection
 
 - **Why it fails.**
   A choice of law cannot deprive a consumer of the mandatory protection of the law of their habitual residence under [Rome I](https://eur-lex.europa.eu/eli/reg/2008/593/oj) Article 6(2).
   [CJEU Amazon, C-191/15](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62015CJ0191) treats a clause that misleads consumers into thinking only the chosen law applies as unfair.
   A consumer can only be sued in the courts of their domicile under [Brussels I bis](https://eur-lex.europa.eu/eli/reg/2012/1215/oj) Article 18(2).
+  Terms that exclude or hinder the consumer's right to take legal action, in particular by requiring arbitration not covered by legal provisions, are indicatively unfair under Unfair Contract Terms Directive Annex point 1(q), and in the UK under Consumer Rights Act 2015 Schedule 2 paragraph 20.
+  In the UK, a pre-dispute arbitration agreement is unfair for a consumer claim up to the amount set under [Arbitration Act 1996 section 91](https://www.legislation.gov.uk/ukpga/1996/23/section/91).
+  Class action waivers and shortened limitation periods drafted for US business terms need the same review before they reach consumers.
 - **Compliant text contains.**
   The chosen law, a statement that the consumer keeps the protection of the mandatory rules of their country of residence, and the courts available to the consumer.
+  Any arbitration, class waiver or shortened claim period limited to business users or to markets where it has been verified for consumers, with the consumer's court route stated.
 
 ## P14 Incomplete or conditioned rights
 
@@ -205,3 +224,16 @@ The goal is wording that meets the applicable law and matches what the site actu
   A general description of the service, the explanations needed to understand how it operates, and how it meets the applicable accessibility requirements, or a link to an equivalent accessibility statement that contains them.
 - **Hold when.**
   The operator's size, the market, or the accessibility assessment is not verified.
+
+## P16 Legal terms narrowed below their statutory meaning
+
+- **Why it fails.**
+  A policy that defines a regulated term more narrowly than the law describes a practice the law covers as if it were outside it.
+  Under the [California Consumer Privacy Act, Civil Code section 1798.140](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.140), a sale includes disclosure for "other valuable consideration", not only money, and sharing covers disclosure for cross-context behavioural advertising whether or not anything is paid.
+  Check whether any disclosure meets the relevant statutory definition or an exception, including the consideration, advertising purpose, and role of each recipient.
+  Assess the overall impression of the notice and make the statutory disclosures and controls prominent where required.
+  Where GDPR applies, check recipient disclosures under Article 13(1)(e) separately from the California definitions.
+- **Compliant text contains.**
+  The statutory term used with its legal meaning, a plain statement of whether the practice occurs, the categories of data and recipients involved, and the opt-out or other control the law requires.
+- **Hold when.**
+  The recipient's role, its contract terms or the applicable state law threshold is not verified.

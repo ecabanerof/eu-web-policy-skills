@@ -13,6 +13,14 @@ You can reach us at {{appropriate contact channels}}.
 Add the operator's geographic address, registry and tax details, or other disclosures where required.
 Identify the contracting party separately if it differs from the site operator.
 
+## Regulated services and authorisations
+
+Use this section when the site presents a regulated service and the applicable rules or the operator's scope call for regulatory disclosures.
+Identify the regulated entity and its role, the activity and jurisdiction its permission covers, the regulator, and any required registration details.
+Verify them in the relevant official register, using sources such as the [FCA Financial Services Register](https://www.fca.org.uk/firms/financial-services-register) for UK financial services where applicable.
+Explain which action is an enquiry and when a separate agreement or regulated service takes effect, if the verified process calls for that distinction.
+Link to a dedicated regulatory disclosures page where appropriate.
+
 ## Using the website
 
 This website lets you {{describe the features available to visitors}}.
@@ -76,7 +84,8 @@ For business customers, fit any cap to the national reasonableness or fairness t
 
 ## Accessibility
 
-Use this section for consumer e-commerce services in the EU unless the operator is a microenterprise.
+Use this section where the applicable national implementation requires accessibility information for the service.
+Verify the service scope, any exemption or transition, including the service microenterprise exemption, and the date the duties apply.
 Describe the service, explain what users need to know to operate it, and explain how it meets the applicable accessibility requirements.
 Link to an accessibility statement instead when that document contains the same information.
 Base the description on an actual accessibility assessment and list any unverified point outside the draft.

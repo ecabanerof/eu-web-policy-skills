@@ -24,7 +24,7 @@
   <!-- BEFORE -->
   <text class="h" x="44" y="84">Terms and conditions</text>
   <rect class="chip" x="44" y="100" width="34" height="17" rx="8.5"/><text class="chipt" x="61" y="112">P9</text>
-  <text class="bad" x="90" y="113">[COMPANY NAME] Ltd ("we", "us", "our")</text>
+  <text class="bad" x="90" y="113">[COMPANY NAME]<tspan fill="#d5deea"> Ltd ("we", "us", "our")</tspan></text>
   <rect class="chip" x="44" y="126" width="34" height="17" rx="8.5"/><text class="chipt" x="61" y="138">P1</text>
   <text class="bad" x="90" y="139">All sales are final. No returns or refunds.</text>
   <rect class="chip" x="44" y="152" width="34" height="17" rx="8.5"/><text class="chipt" x="61" y="164">P10</text>
@@ -56,7 +56,7 @@
 
   <!-- AFTER -->
   <text class="h" x="512" y="84">Terms and conditions</text>
-  <text class="ok" x="512" y="113">Alder Example Shop sells the goods on this website.</text>
+  <text class="ok" x="512" y="113">Alder Example Shop ("we", "us", or "our") sells the goods.</text>
   <text class="ok" x="512" y="139">You can cancel within 14 days after you receive your order.</text>
   <text class="ok" x="512" y="165">Changes apply only to orders placed after we publish them.</text>
 

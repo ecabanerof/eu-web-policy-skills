@@ -28,7 +28,7 @@ The draft is based on the facts below and covers only the excerpts shown.
 
 | Before | Tell | Treatment | Reason |
 | --- | --- | --- | --- |
-| `[COMPANY NAME] Ltd` | P9 | Name the seller shown at checkout and hold the legal name and address | The trader's identity and geographic address are required before a distance contract |
+| `[COMPANY NAME] Ltd` | P9 | Replace the placeholder with the seller shown at checkout, keep the "we", "us" and "our" definitions, and hold the legal name and address | The trader's identity and geographic address are required before a distance contract |
 | Blanket ban on returns | P1 | Replace with the change-of-mind cancellation right and a separate route for faulty orders | The shop sells ordinary goods online to UK consumers, who cannot waive these rights |
 | Changes at any time without notice | P10 | Apply changes only to later orders | A one-off sale cannot be altered after the contract is made |
 | Privacy reassurance and "fully GDPR compliant" | P6, P7 | Remove | Filler and an unsupported compliance claim |
@@ -37,3 +37,6 @@ The draft is based on the facts below and covers only the excerpts shown.
 | EU-US Privacy Shield | P8 | Remove and hold the transfer mechanism | Privacy Shield was invalidated in 2020 and the analytics provider's location is unknown |
 | Consent through continued browsing | P2 | Replace with the observed analytics choice and the route to reopen settings | Staging evidence shows a deliberate choice controls analytics |
 | "Only strictly necessary cookies" | P11 | Remove | The site also runs optional analytics |
+
+When reviewing the terms excerpt, apply P9 to `[COMPANY NAME] Ltd` and hold the seller's legal name for verification.
+The accompanying definitions of "we", "us" and "our" are acceptable once the seller is correctly identified and can be preserved if used consistently.

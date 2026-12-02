@@ -6,7 +6,7 @@ The handover records what the fictional operator still needs to complete.
 
 ## Terms and conditions excerpt
 
-Alder Example Shop sells the goods on this website.
+Alder Example Shop ("we", "us", or "our") sells the goods on this website.
 You can cancel your order within 14 days after the day you receive it, without giving a reason.
 Send a clear statement of your decision to orders@alder-example.example.
 You then have another 14 days to send the goods back.
@@ -45,6 +45,7 @@ Open **Cookie settings** in the footer to reject analytics or change or withdraw
 "By continuing to browse this website, you agree to our cookies." → "Optional analytics starts after you choose to allow it." (P2)
 "We may change these terms at any time without notice." → "Changes to these terms apply only to orders placed after we publish them." (P10)
 "We only use strictly necessary cookies." → removed, because the site also runs optional analytics (P11)
+"[COMPANY NAME] Ltd ("we", "us", "our") operates this website." → "Alder Example Shop ("we", "us", or "our") sells the goods on this website." with the legal name held (P9)
 ```
 
 ## Handover

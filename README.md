@@ -1,10 +1,10 @@
 # Website Terms, Privacy Policy, and Cookie Policy Skills
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="A policy page marked up like a legal redline: consent by browsing, open-ended retention and a no-refunds clause are struck through, tagged P2, P5 and P1, and replaced with compliant wording or held for the operator">
+  <img src="assets/banner.svg" width="100%" alt="A policy review showing proposed revisions to a no-refunds clause and consent by browsing, with retention marked for verification">
 </p>
 
-<p align="center">Open-source agent skills that make website terms, privacy policies, and cookie policies meet the law that applies to the site.</p>
+<p align="center">Open-source agent skills for drafting and reviewing website terms, privacy policies, and cookie policies.</p>
 
 <p align="center"><a href="https://skills.sh/ecabanerof/eu-web-policy-skills"><img src="https://skills.sh/b/ecabanerof/eu-web-policy-skills" alt="Skills.sh"></a></p>
 
@@ -12,7 +12,7 @@ Most legal pages are copied from a template and never checked against the site o
 "All sales are final" on a shop whose customers have a statutory right to cancel.
 "By continuing to browse, you accept our cookies" when consent must be an affirmative choice.
 "We keep information for as long as necessary" when the law asks for a period or concrete criteria.
-These skills find that wording, replace it with text that contains every element the applicable rule requires, and hand back the facts only the operator can confirm.
+These skills flag those clauses, propose wording based on the verified facts and applicable rules, and list the details the operator needs to confirm.
 
 Choose the documents you need, describe what your website does, and name the markets you want to cover.
 Each skill combines an editable template with prompts for verifying business facts, checking official legal sources, and identifying implementation work.
@@ -41,7 +41,7 @@ Resolve references and templates relative to the selected `SKILL.md` and ask the
 
 A fictional UK shop sells stationery online.
 Its checkout shows the price and delivery charge, and its analytics starts after the visitor allows it.
-Here is how a review treats its terms, privacy and cookie excerpts, with each problem tagged by the rule it breaks.
+The review tags issues in the terms, privacy and cookie excerpts so the operator can trace each proposed change.
 
 <p align="center">
   <img src="assets/policy-tells-anatomy.svg" width="100%" alt="A shop's legal pages with eleven policy tells tagged by rule id, next to the same excerpts after review">
@@ -60,13 +60,14 @@ The [policy tells catalogue](skills/global-web-policies/references/policy-tells.
 | P6 | Reassurance filler | "We take your privacy very seriously" | Clarity under GDPR Article 12(1), not a breach on its own |
 | P7 | Unverified compliance or security claims | "fully GDPR compliant", "100% secure" | Unfair Commercial Practices Directive Article 6; UK DMCC Act 2024 |
 | P8 | Wrong-market or repealed law | EU-US Privacy Shield, Directive 95/46/EC, the EU ODR platform | CJEU Schrems II; GDPR Article 94; Regulation 2024/3228 |
-| P9 | Template leftovers and missing operator identity | `[COMPANY NAME]` | E-Commerce Directive Article 5, Consumer Rights Directive Article 6, GDPR Article 13(1)(a) |
+| P9 | Template leftovers and missing operator identity | `[COMPANY NAME]`, while the defined terms "we", "us" and "our" stay | E-Commerce Directive Article 5, Consumer Rights Directive Article 6, GDPR Article 13(1)(a) |
 | P10 | Changes without notice | "We may change these terms at any time" | Unfair Contract Terms Directive Annex 1(j) and 1(k), Digital Content Directive Article 19 |
-| P11 | Text that contradicts the site | "Only strictly necessary cookies" while analytics loads | GDPR Articles 5(1)(a), 13 and 14, ePrivacy Article 5(3) |
+| P11 | Text that contradicts the site or itself | "Only strictly necessary cookies" while analytics loads | GDPR Articles 5(1)(a), 13 and 14, ePrivacy Article 5(3) |
 | P12 | Blanket liability exclusions | "We are not liable for any loss" | Unfair Contract Terms Directive Annex 1(a) and 1(b); UK Consumer Rights Act 2015 sections 31 and 65 |
-| P13 | Governing law that removes consumer protection | "governed exclusively by the laws of Delaware" | Rome I Article 6(2), CJEU Amazon C-191/15, Brussels I bis Article 18 |
+| P13 | Governing law or dispute terms that remove consumer protection | "governed exclusively by the laws of Delaware" | Rome I Article 6(2), CJEU Amazon C-191/15, Brussels I bis Article 18 |
 | P14 | Incomplete or conditioned rights | No right to object, or "contact us before complaining" | GDPR Articles 13(2), 21(4) and 77; UK Data Protection Act 2018 section 164A |
 | P15 | Missing accessibility information | No accessibility description for a consumer online shop | European Accessibility Act Article 13(2) and Annex V |
+| P16 | Legal terms narrowed below their statutory meaning | A sale or sharing statement that describes only monetary payments | California Civil Code § 1798.140 |
 
 A tell is a lead, not a conclusion.
 The skill confirms the rule for the selected market and the site facts before changing the text, and a deletion counts as a fix only when no legal requirement depends on the deleted text.
@@ -321,7 +322,7 @@ The [privacy policy template](skills/eu-privacy-notice/assets/privacy-template.m
 When changing a legal rule, link to the official consolidated text, decision, or current regulator guidance and record its applicability date.
 Check national transposition and, where relevant, EEA incorporation and territorial extent.
 Keep examples fictional and keep private project evidence outside this repository.
-Each skill must work when installed on its own, so it carries every file it reads and never fetches this repository at runtime.
+Each skill bundles its references and templates so a standalone installation has everything it needs.
 Some files are therefore copies: `policy-tells.md` from the global skill, `jurisdictions.md` from [JURISDICTIONS.md](JURISDICTIONS.md), and the global skill's `eu-*-legal-basis.md` from each European skill's `legal-basis.md`.
 Edit the source file and copy it unchanged to each copy listed in [`scripts/validate.py`](scripts/validate.py).
 Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical copies, links to the repository from inside a skill, and relative links.
