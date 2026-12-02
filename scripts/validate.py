@@ -18,6 +18,10 @@ COPIES = {
         f"skills/{name}/references/policy-tells.md"
         for name in ("eu-website-terms", "eu-privacy-notice", "eu-cookie-policy")
     ],
+    "skills/global-web-policies/references/model-policies.md": [
+        f"skills/{name}/references/model-policies.md"
+        for name in ("eu-website-terms", "eu-privacy-notice", "eu-cookie-policy")
+    ],
     "JURISDICTIONS.md": [
         f"skills/{name}/references/jurisdictions.md"
         for name in (

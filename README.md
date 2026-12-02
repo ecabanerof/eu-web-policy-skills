@@ -220,6 +220,18 @@ The profiles help the agent ask focused questions and add only the clauses and n
 | Creative and professional sites | Portfolios, enquiries, bookings, client galleries, embedded media, and external ticket links | [Terms](skills/eu-website-terms/references/business-profiles.md#creative-and-professional-sites) · [Privacy](skills/eu-privacy-notice/references/business-profiles.md#creative-and-professional-sites) · [Cookies](skills/eu-cookie-policy/references/business-profiles.md#creative-and-professional-sites) · [Global](skills/global-web-policies/references/business-profiles.md#creative-and-professional-sites) |
 | Restaurants and food sales | Menus, reservations, allergens, delivery, dietary notes, and ordering tools | [Terms](skills/eu-website-terms/references/business-profiles.md#restaurants-and-food-sales) · [Privacy](skills/eu-privacy-notice/references/business-profiles.md#restaurants-and-food-sales) · [Cookies](skills/eu-cookie-policy/references/business-profiles.md#restaurants-and-food-sales) · [Global](skills/global-web-policies/references/business-profiles.md#restaurants-and-food-sales) |
 
+## Policy drafting patterns
+
+The [drafting patterns](skills/global-web-policies/references/model-policies.md) help you organise a policy so readers can find the facts and choices relevant to them.
+Each skill bundles the guide and uses it alongside its templates and business profiles.
+
+| Document | Patterns to use where relevant |
+| --- | --- |
+| Privacy policy | A short summary for longer notices, tables for processing details, and market sections where requirements differ |
+| Cookie policy | An inventory covering the site's actual storage and tracking technologies, with a clear route to the available controls |
+| Website terms | Clear scope, clauses for the site's actual offer, and purchase and cancellation information where applicable |
+| Regulatory disclosures | A list of verified licences or registrations where relevant, organised by entity and jurisdiction |
+
 ## Drafting templates
 
 ### Website terms and conditions
@@ -323,7 +335,7 @@ When changing a legal rule, link to the official consolidated text, decision, or
 Check national transposition and, where relevant, EEA incorporation and territorial extent.
 Keep examples fictional and keep private project evidence outside this repository.
 Each skill bundles its references and templates so a standalone installation has everything it needs.
-Some files are therefore copies: `policy-tells.md` from the global skill, `jurisdictions.md` from [JURISDICTIONS.md](JURISDICTIONS.md), and the global skill's `eu-*-legal-basis.md` from each European skill's `legal-basis.md`.
+The shared copies include `policy-tells.md` and `model-policies.md` from the global skill, `jurisdictions.md` from [JURISDICTIONS.md](JURISDICTIONS.md), and the global skill's `eu-*-legal-basis.md` from each European skill's `legal-basis.md`.
 Edit the source file and copy it unchanged to each copy listed in [`scripts/validate.py`](scripts/validate.py).
 Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical copies, links to the repository from inside a skill, and relative links.
 

@@ -9,6 +9,7 @@ Read [European privacy and national sources](references/legal-basis.md) before d
 For a draft or rewrite, use the [privacy policy and short notice template](assets/privacy-template.md).
 Use the matching [business profiles](references/business-profiles.md) for SaaS, AI services, e-commerce, creative and professional sites, or restaurants and food sales.
 Combine profiles by actual processing purpose and reuse shared facts.
+Use the [drafting patterns](references/model-policies.md) where they improve clarity in the selected document template and business profile.
 For a review, check the existing text against the [policy tells](references/policy-tells.md).
 Tag matching findings with their ids and report other issues supported by the evidence.
 Read references and templates from the same skill folder, using the same repository revision for link-based use.
