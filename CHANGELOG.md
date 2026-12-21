@@ -16,7 +16,8 @@ The skills produce editorial and implementation guidance, not legal advice.
 - The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (SI 2026/1275), which apply from the same date, are now cited.
 - Terms reviews for UK consumer subscriptions check pre-contract information, reminder notices, the cooling-off right and the cancellation route.
 - Reviewers are asked to verify the transitional provisions in section 275 before applying the regime to a contract entered into before 1 January 2027.
-- The skill ZIPs in `downloads/` were regenerated.
+- The skill ZIPs in `downloads/`, the plugin manifest and the README download section now carry version 1.1.1.
+- The README links to this changelog from a new What's new section.
 
 ## [1.1.0] - 2026-12-02
 

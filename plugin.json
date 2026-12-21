@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "eu-web-policy-skills",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Draft and review website terms, privacy policies, and cookie policies for European and other selected markets.",
   "homepage": "https://github.com/ecabanerof/eu-web-policy-skills",
   "repository": "https://github.com/ecabanerof/eu-web-policy-skills",

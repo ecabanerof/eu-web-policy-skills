@@ -31,6 +31,12 @@ Show the key changes and tell me what I still need to verify.
 Share the current policy text or public URLs if you want a review.
 For recurring use, see [installation](#install-and-use).
 
+## What's new
+
+**Version 1.1.1, the 2027 New Year update.**
+The UK subscription contracts regime in the Digital Markets, Competition and Consumers Act 2024 comes into force on 1 January 2027, and the terms skills now check subscription offers against it.
+See the [changelog](CHANGELOG.md) for every release and the legal baseline each one reflects.
+
 ## For agents
 
 Open the [global-web-policies skill](https://raw.githubusercontent.com/ecabanerof/eu-web-policy-skills/main/skills/global-web-policies/SKILL.md) and follow it for the user's selected markets and documents.
@@ -172,7 +178,7 @@ Describe your website, the markets it serves, and the policies you want to draft
 
 ### Upload to Claude
 
-Download a version 1.1.0 ZIP for each skill you want to enable.
+Download a version 1.1.1 ZIP for each skill you want to enable.
 
 | Skill | Download |
 | --- | --- |
@@ -386,7 +392,7 @@ The shared copies include `policy-tells.md` and `model-policies.md` from the glo
 Edit the source file and copy it unchanged to each copy listed in [`scripts/validate.py`](scripts/validate.py).
 Run `python scripts/validate.py` before opening a pull request to check skill metadata, identical copies, links to the repository from inside a skill, and relative links.
 When changing a skill, stage any new skill files and regenerate the downloadable ZIPs with `python scripts/package_skills.py`.
-When releasing a new version, update the version in the plugin manifest and the download section before generating the ZIPs.
+When releasing a new version, add an entry to the [changelog](CHANGELOG.md), then update the version in the plugin manifest and the download section before generating the ZIPs.
 Run `python scripts/package_skills.py --check` to verify that the ZIPs match the source folders and the manifest version.
 
 Open an issue or pull request for a source correction, a new market reference, or an example that reveals a gap in a template.
