@@ -1,6 +1,6 @@
 # Website terms and consumer contracts
 
-Baseline checked on 9 November 2026, with accessibility, UK subscriptions and EU AI rules updated on 2 December 2026.
+Baseline checked on 9 November 2026, with accessibility and EU AI rules updated on 2 December 2026 and UK subscriptions updated on 21 December 2026.
 For a new draft, open the current official texts and verify which version applies to the planned launch or contract date.
 Distinguish regulations, transposed directives, court decisions, and regulator guidance.
 
@@ -59,7 +59,9 @@ Distinguish regulations, transposed directives, court decisions, and regulator g
   Verify the governing-law and forum rules separately before using EU clauses.
 - **United Kingdom.** Start with the [Consumer Contracts Regulations 2013](https://www.legislation.gov.uk/uksi/2013/3134/contents), [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/contents), and [government distance-selling guidance](https://www.gov.uk/online-and-distance-selling-for-businesses).
   Check territorial extent, current rules and [commencement of subscription rules](https://www.gov.uk/government/publications/subscription-contracts) for the actual contract date.
-  The subscription contracts regime in the Digital Markets, Competition and Consumers Act 2024 was not in force on the baseline date, and the government's April 2026 consultation response anticipated commencement in spring 2027.
+  The subscription contracts regime in Part 4, Chapter 2 of the Digital Markets, Competition and Consumers Act 2024 comes into force on 1 January 2027 under [SI 2026/1365](https://www.legislation.gov.uk/uksi/2026/1365/contents/made), together with the [Consumer Subscription Contracts (Cancellation and Information) Regulations 2026](https://www.legislation.gov.uk/uksi/2026/1275/contents/made).
+  For a subscription offered to UK consumers from that date, check the pre-contract information, reminder notices, cooling-off right and cancellation route that the regime requires.
+  Verify the transitional provisions in section 275 before applying the regime to a contract entered into before 1 January 2027.
   The Act's unfair commercial practices rules have applied since 6 April 2025.
   Where the trader targets consumers in the EU, elsewhere in the EEA or in other markets, assess the applicable protections separately.
 - **Switzerland.** Start with the [Federal SME Portal's e-commerce guidance](https://www.kmu.admin.ch/en/statutory-obligations-swiss-and-european-e-commerce-laws), then verify the applicable federal law on seller disclosure, electronic contracting, guarantees and return or withdrawal terms.
